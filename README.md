@@ -1,59 +1,61 @@
-Hi, I'm Anusha Gowda! 👋
+👋 Hi, I'm Anusha Gowda!
 
-🎓 B.E. Computer Science and Engineering Student
+🎓 Computer Science Engineering Student | Aspiring Data Analyst
 
-📊 Aspiring Data Analyst | Interested in Business Analytics
+Welcome to my GitHub profile! I'm passionate about Data Analytics, Business Intelligence, and technology.
 
-👩‍💻 About Me
+🌟 About Me
 
-- Currently pursuing B.E. in Computer Science and Engineering.
-- Interested in Data Analytics and Business Intelligence.
-- Learning Python, SQL, and Power BI.
-- Enjoy working with data, visualization, and solving real-world problems.
-- Building practical projects to improve my technical skills.
+- 🎓 Pursuing B.E. in Computer Science and Engineering at DBIT.
+- 📊 Aspiring Data Analyst interested in transforming data into insights.
+- 💻 Learning Python, SQL, Power BI and Excel.
+- 🚀 Building practical projects to improve my technical skills.
+- 📈 Interested in Data Visualization and Business Analytics.
 
 🛠️ Technical Skills
 
-- Programming: Python 
-- Data Analysis: Pandas, NumPy
-- Visualization: Power BI, Matplotlib, Seaborn
-- Database: SQL, MySQL
-- Tools: Jupyter Notebook, Git, GitHub, VS Code
-- Machine Learning: Scikit-learn
+Programming: Python
+
+Data Analytics: Pandas, NumPy, Excel, SQL
+
+Visualization: Power BI, Matplotlib, Seaborn
+
+Database: MySQL
+
+Tools: Jupyter Notebook, Git, GitHub, Streamlit, VS Code
 
 🚀 My Projects
 
-📊 1. Customer Churn Analysis
+1. Customer Churn Analysis
 
-An end-to-end data analytics and machine learning project to analyze customer behaviour and predict churn.
-Technologies: Python, SQL, Power BI, Machine Learning.
+Python, SQL, Power BI and Machine Learning.
 
 "View Project" (https://github.com/anusha-gowdamr/Customer-Churn-Analysis)
 
-📈 2. Excel Bike Sales Dashboard
+2. Excel Bike Sales Dashboard
 
-An interactive Excel dashboard for exploring bike sales data and generating business insights.
-Technologies: Microsoft Excel, Data Visualization.
+Excel-based sales analysis and visualization.
 
 "View Project" (https://github.com/anusha-gowdamr/Excel-Bike-Sales-Dashboard)
 
-📦 3. Inventory Management System
+3. Inventory Management System
 
-A database management project designed to manage inventory, products, suppliers, purchases and sales.
-Technologies: PHP, MySQL, XAMPP.
+A database management application using PHP and MySQL.
 
 "View Project" (https://github.com/anusha-gowdamr/inventory-management-system)
 
-🎯 4. FocusFlow
+4. FocusFlow
 
-A productivity management application focused on smart task scheduling and time tracking.
-Technologies: Python, Flask, MySQL.
+A productivity management software project.
 
 "View Project" (https://github.com/anusha-gowdamr/FocusFlow)
 
-🎯 Career Goal
+🎯 Career Goals
 
-To become a skilled Data Analyst and use data-driven insights to solve business problems.
+- Become a skilled Data Analyst.
+- Improve my analytical and problem-solving skills.
+- Gain practical industry experience.
+- Build meaningful data-driven solutions.
 
 📫 Connect With Me
 
