@@ -57,9 +57,10 @@ A productivity management software project.
 - Gain practical industry experience.
 - Build meaningful data-driven solutions.
 
-📫 Connect With Me
-
+📫 Let's Connect!
+- I'm always intrested in learning, collaborating, and exploring opportunities in Data Analytics 
 - GitHub: "anusha-gowdamr" (https://github.com/anusha-gowdamr)
+- LinkedIn: "Anusha M R" (https://www.linkedin.com/in/anusha-m-r-a9986a384)
 
 ---
 
